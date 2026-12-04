@@ -50,3 +50,10 @@ Los capítulos 2 a 6 siguen el guion aprobado en la conversación.
 ## Referencias de la protagonista
 - **Usar solo fotos reales de estudio, sin fondo,** subidas a Higgsfield: 821fd108 (Renata), 4f34cb87, acb12277, 18f4e1cc y 4cc78cf0 (Colomba).
 - **No usar** las fotos del parque de las fichas del Renata y del Inés: son montajes generados, no sirven para el parecido.
+
+## Capítulo 2 · fotos aprobadas (Conjunto Matilde)
+- **Panel de detective:** d6be4708-ac35-4ed8-90e5-d259e3d2d664 (nueva desde cero, brazos cruzados, sonrisa suave)
+- **Sillón mirando a cámara:** f9be72c1-7505-4a73-8ec2-718e2a67de99 (expresión suavizada)
+- **Celular "¿en serio?":** a44f9aaf-cc1e-4245-9005-95dd279889fe (sin ceño)
+- **Sin cambios:** alivio 53420804, abraza 4884fd4b, visto 137837b5, celebra 9441241b
+- **Aprendizaje:** las expresiones serias o enojadas deforman el parecido. Usar expresiones relajadas o sonrientes.
