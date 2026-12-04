@@ -232,3 +232,18 @@ def piezas_extra(out):
     cartel_inicio().save(os.path.join(out, "cartel_inicio.png"))
     etiqueta_flashback().save(os.path.join(out, "flashback.png"))
     bloque(["Me robaron."], H * 0.82, tam=64).save(os.path.join(out, "gancho.png"))
+
+
+def pantalla_final(pregunta, premio="Gift Card de $15.000", proximo="", ganadora=""):
+    """Pantalla final de un capítulo: pregunta del sorteo (Halimun), premio, próximo capítulo y ganadora anterior."""
+    fin = Image.new("RGBA", (W, H), CORAL + (255,))
+    trazos_A(fin)
+    fin.alpha_composite(bloque(pregunta, H * 0.27, tam=110, fuente=SCRIPT, caja=None, interlinea=1.12))
+    fin.alpha_composite(bloque(["Etiquétala en los comentarios", "y participa por una"], H * 0.47, tam=44))
+    fin.alpha_composite(titulo([premio], H * 0.56, tam=56, caja=None))
+    if proximo:
+        fin.alpha_composite(bloque([proximo], H * 0.635, tam=34, caja=None, color=(255, 255, 255, 220)))
+    if ganadora:
+        fin.alpha_composite(bloque([ganadora], H * 0.675, tam=30, caja=None, color=(255, 255, 255, 200)))
+    logo_secundario(fin, 560, H * 0.73)
+    return fin.convert("RGB")
