@@ -28,7 +28,7 @@ MORADO = (145, 60, 120)
 MARCA = os.path.join(AQUI, "..", "marca")
 FOTOS = os.environ.get("CAP2_FOTOS", os.path.join(AQUI, "fotos_cap2"))
 CLIPS = os.path.join(AQUI, "clips")
-DUR = 32.5
+DUR = 33.1
 Y_SUB = 0.68  # zona segura de Reels: sobre el nombre de usuario y la descripción
 
 
@@ -301,13 +301,14 @@ def construir(modo, tmp):
         (6.7, 9.0, ["Prueba A: se la puso", "para ir a la pega."]),
         (9.15, 11.6, ["Prueba B:", "en la once de la tía."]),
         (11.75, 13.0, ["Y prueba C…"]),
-        (13.1, 15.2, ["Esa no es mi Colomba.", "Es nueva."]),
-        (15.3, 17.4, ["La compró con su", "tarjeta de regalo."]),
-        (18.0, 20.0, ["¿Saben qué?", "Esto es buena noticia."]),
-        (20.1, 22.0, ["Si ya tiene la suya…"]),
-        (22.1, 24.6, ["…al fin me va a", "devolver la mía."]),
+        (13.1, 15.65, ["Esa no es mi Colomba.", "Es nueva."]),
+        (15.7, 17.4, ["La compró con su", "tarjeta de regalo."]),
+        (18.0, 20.25, ["¿Saben qué?", "Esto es buena noticia."]),
+        (20.3, 21.8, ["Si ya tiene la suya…"]),
+        (21.9, 24.4, ["…al fin me va a", "devolver la mía."]),
     ]
     CONGELA = 14.8
+    VEL_C = 0.62  # la prueba C va más lenta: se congela de frente, mostrando la blusa
     N2_FOTO = (205, 773, 422, 1027)  # foto de la polaroid en la mano (coords 1080x1920)
 
     def toma(t):
@@ -339,10 +340,10 @@ def construir(modo, tmp):
             return s["PB"].cuadro(z=1.04 + 0.07 * u / 2.6, cx=0.55, cy=0.45)
         if t < 17.4:
             u = min(t, CONGELA) - 11.6
-            return s["C"].cuadro(z=1.0 + 0.08 * u / 3.2, cx=0.5, cy=0.42, t=u)
+            return s["C"].cuadro(z=1.0 + 0.08 * u / 3.2, cx=0.5, cy=0.42, t=u * VEL_C)
         if t < 17.95:  # la prueba C se encoge hasta la polaroid en su mano
             u = suave((t - 17.4) / 0.45)
-            c = s["C"].cuadro(z=1.08, cx=0.5, cy=0.42, t=CONGELA - 11.6)
+            c = s["C"].cuadro(z=1.08, cx=0.5, cy=0.42, t=(CONGELA - 11.6) * VEL_C)
             fondo = s["N2"].cuadro(z=1.0, cx=0.45, cy=0.40, t=0)
             x0, y0, x1, y1 = N2_FOTO
             bx = [0 + (x0 - 0) * u, 0 + (y0 - 0) * u, W + (x1 - W) * u, H + (y1 - H) * u]
@@ -383,10 +384,10 @@ def construir(modo, tmp):
             E = Panel.E
             a = panel.ventana(150 * E, 500 * E, 150 * E + W * E * 0.72, 500 * E + H * E * 0.72)
             return cortina(a, fin, (t - 26.2) / 0.5)
-        if t < 31.0:
+        if t < 31.6:
             return fin
         img = Image.new("RGBA", (W, H), (8, 8, 10, 255))
-        u = suave((t - 31.15) / 0.25)
+        u = suave((t - 31.75) / 0.25)
         img.alpha_composite(con_alfa(noti, u), (40, int(H * 0.42 - 60 * (1 - u))))
         return img.convert("RGB")
 
@@ -418,7 +419,7 @@ def construir(modo, tmp):
         if CONGELA <= t < 17.4:
             p = suave((t - CONGELA) / 0.6)
             d = ImageDraw.Draw(img)
-            caja = [170, 560, 1010, 1320]
+            caja = [150, 640, 960, 1380]
             d.arc(caja, 200, 200 + 380 * p, fill=CORAL + (255,), width=12)
         pon(producto, 15.4, 17.35)
         return img.convert("RGB")
@@ -429,7 +430,7 @@ def construir(modo, tmp):
 def render(modo):
     import tempfile
     os.makedirs(os.path.join(AQUI, "armado"), exist_ok=True)
-    salida = os.path.join(AQUI, "armado", f"cap2_{modo}.mp4")
+    salida = os.path.join(AQUI, "armado", "cap2_video.mp4" if modo == "final" else f"cap2_{modo}.mp4")
     with tempfile.TemporaryDirectory() as tmp:
         toma, capas = construir(modo, tmp)
         p = subprocess.Popen(["ffmpeg", "-y", "-loglevel", "error", "-f", "rawvideo", "-pix_fmt", "rgb24",
