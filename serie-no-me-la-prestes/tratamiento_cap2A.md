@@ -1,6 +1,6 @@
 # Capítulo 2 · "Las pruebas" · Tratamiento de dirección
 
-**Publicación:** domingo 6 de diciembre · Reel 9:16 · 30 s aprox.
+**Publicación:** sábado 5 de diciembre, 20:00 · Reel 9:16 · 30 s aprox.
 **Prendas:** Blusa Colomba (la Cata), Blusa Sara (la Cata) y Conjunto Matilde (tú).
 
 ---
@@ -40,7 +40,7 @@ Una investigadora con humor arma su caso sobre un panel de corcho. Las fotos de 
 | 8 | 17,4–20,0 | **CORTE POR COINCIDENCIA:** la polaroid C congelada se aleja y ahora está **en tu mano**. Primer plano tuyo con luz de lámpara: sorpresa que se vuelve sonrisa *(nueva N2, animada)*. | "¿Saben qué? Esto es buena noticia." | La música vuelve en tono mayor y cálido. |
 | 9 | 20,0–24,6 | **PLANO MEDIO:** el alivio, en el mismo set, con las manos juntas, un suspiro y una sonrisa *(nueva N3, animada)*. | "Si ya tiene la suya… al fin me va a devolver la mía." | La música sube. |
 | 10 | 24,6–26,2 | **REMATE:** en el panel aparece un post-it nuevo, "DEVOLUCIÓN: ✓ pronto ♥". Cae lentamente al suelo *(se arma aquí, sin créditos)*. | — | Un sonido de papel y una nota musical que queda colgando. Ironía dramática: el público sabe que no va a volver. |
-| 11 | 26,2–31,0 | **Hilo rojo → PANTALLA FINAL:** "¿Quién tiene pruebas de tu ropa?" · Gift Card de $15.000 · "Ganadora caso N°1: @___" · "Cap. 3 · martes 8". | Opcional: "¿Quién tiene pruebas de tu ropa? Etiquétala y participa." | Cierre musical. |
+| 11 | 26,2–31,0 | **Hilo rojo → PANTALLA FINAL:** "¿Quién tiene pruebas de tu ropa?" · Gift Card de $15.000 · "Ganadora caso N°1: @___" · "Cap. 3 · lunes 7". | Opcional: "¿Quién tiene pruebas de tu ropa? Etiquétala y participa." | Cierre musical. |
 | 12 | 31,0–32,5 | **GANCHO DESPUÉS DEL CIERRE:** fondo negro, suena una notificación y aparece un mensaje de la Cata: *"oye… ¿me prestas tu short de lentejuelas? 🎉"* | — | Sonido de notificación y corte a negro. Prepara el capítulo 3 (opción 3C, "¿En qué momento?"). |
 
 **Ritmo:** los cortes de las pruebas van al pulso de la música (~105 bpm). El silencio de la prueba C es el único "respiro" y por eso pega.
@@ -95,10 +95,10 @@ Kling 720p, 5 s, a 12,5 créditos cada clip:
 | Música y efectos | Por cotizar |
 | **Total** | **~57–73**, de unos 2.603 disponibles (menos del 3 %) |
 
-## 9. Plan para llegar al domingo
-- **Hoy, viernes 4:** apruebas el tratamiento → genero N1 a N3 (y N4 si la quieres) → apruebas las fotos.
-- **Sábado 5:** con tu OK, animo y genero la voz → armo un **animatic** (el borrador del montaje) → ajustes → versión final.
-- **Domingo 6:** se publican el reel, la portada y las historias.
+## 9. Plan para publicar hoy (sábado 5, 20:00)
+- Con tu OK: animación de los 5 clips y la voz (~30 min de generación).
+- Armado final con voz, música y efectos (~1 h) → revisión → se publica a las 20:00.
+- La ganadora del caso N°1 tiene que estar sorteada antes del armado, para ponerla en la pantalla final.
 
 ## 10. Antes de publicar, revisar
 - **Stock:** el Conjunto Matilde tenía 2 unidades. Revisar también la Blusa Sara, porque es la prenda que la historia "vende".

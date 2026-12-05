@@ -16,15 +16,23 @@
 | Mar 1 dic | Cap. 1 "La desaparición" | Blusa Colomba | Gift Card $15.000 |
 | Mié 2 dic | Lanzamiento de la Gift Card física 3D | Gift Card | Ninguno |
 | Jue 3 dic | Live 1 "Abrimos el clóset" | Mercadería nueva | Ninguno |
-| Vie 4 dic | Cap. 2 "Las pruebas" | Colomba y Sara | Gift Card $15.000 |
-| Dom 6 dic | Cap. 3 "Operación Año Nuevo" | Short Andrea | Gift Card $15.000 |
-| Mar 8 dic | Cap. 4 "Feliz Navidad, dijeron" | Vestido Leonor y Colomba | Gift Card $15.000 |
-| Jue 10 dic | Cap. 5 "Lo único que no se presta" y Live 2 | Cartera Victoria, por encargo | Gift Card $15.000 |
-| Vie 11 dic | Correo 3: amigo secreto | Gift Card | Ninguno |
-| Sáb 12 dic | Cap. 6 "La solución" (final) | Gift Card | 2 Gift Cards de $30.000 |
-| Lun 14 dic, 23:59 | Cierre del concurso | Ninguna | Ninguno |
-| Mar 15 dic | Live 3: sorteo en vivo | Ninguna | Ninguno |
+| **Sáb 5 dic, 20:00** | **Cap. 2 "Las pruebas"** (se anuncia la ganadora del caso N°1) | Colomba, Sara y Matilde | Gift Card $15.000 (cierra lun 7, 18:00) |
+| Dom 6 dic | Historias: encuesta "¿Le devolverá la Colomba?" y la prueba C con el sticker de la Blusa Sara | Blusa Sara | Recordatorio |
+| **Lun 7 dic, 20:00** | **Cap. 3** (víspera de feriado: la gente está en casa y con tiempo) | Short Andrea y Colomba | Gift Card $15.000 (cierra mié 9, 18:00) |
+| **Mar 8 dic (feriado)** | **Sin capítulo.** Carrusel "Looks de Año Nuevo" con el Short Andrea e historias de recordatorio del sorteo | Short Andrea | Recordatorio |
+| **Mié 9 dic, 20:00** | **Cap. 4 "Feliz Navidad, dijeron"** | Vestido Leonor y Colomba | Gift Card $15.000 (cierra vie 11, 18:00) |
+| Jue 10 dic, 10:00 | Correo 3: amigo secreto con la Gift Card (un día antes que en el plan anterior, para llegar antes de los cierres del 15) | Gift Card | Ninguno |
+| **Vie 11 dic, 20:00** | **Cap. 5 "La cartera es sagrada"** y Live 2 a las 20:30 | Cartera Victoria, por encargo | Gift Card $15.000 (cierra dom 13, 11:00) |
+| **Dom 13 dic, 12:00** | **Cap. 6 "La solución" (final)** | Gift Card | 2 Gift Cards de $30.000 |
+| Lun 14 dic, 23:59 | Cierre del concurso final | Ninguna | Ninguno |
+| Mar 15 dic, 20:00 | Live 3: sorteo en vivo | Ninguna | Ninguno |
 | Mié 23 dic | Escena post-créditos | Short Andrea | Ninguno |
+
+**Reglas del calendario (actualizado el 5 de diciembre):**
+- Los capítulos se publican a las **20:00**, el horario de más uso en la tarde. El final va el **domingo a mediodía**, para que el sorteo grande tenga más de un día completo de participación.
+- **El feriado del martes 8 queda sin capítulo.** El lunes 7 en la noche es víspera de feriado y suele tener buen alcance. El feriado se usa para contenido liviano de venta (looks de Año Nuevo), sin cortar el hilo de la serie.
+- Cada sorteo de $15.000 **cierra 2 horas antes del capítulo siguiente**, y la ganadora se anuncia en la pantalla final de ese capítulo.
+- Las fechas de los capítulos quedan separadas por 2 días (5 → 7 → 9 → 11 → 13), así que hay un ritmo fijo y fácil de recordar: **"día por medio"**.
 
 ## Toma por toma
 

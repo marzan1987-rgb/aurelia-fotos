@@ -281,7 +281,7 @@ def construir(modo, tmp):
                    "C": Image.open(F("09_cata_sara.png")).convert("RGB")})
     titulo = ov.tarjeta_titulo("Capítulo 2")
     fin = ov.pantalla_final(["¿Quién tiene", "pruebas de tu ropa?"],
-                            proximo="Cap. 3 · martes 8 de diciembre",
+                            proximo="Cap. 3 · lunes 7 de diciembre · 20:00",
                             ganadora="Ganadora caso N°1: @______")
     sub = {}
 
