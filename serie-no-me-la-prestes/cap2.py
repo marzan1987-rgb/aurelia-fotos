@@ -280,9 +280,8 @@ def construir(modo, tmp):
                    "B": Image.open(F("08_cata_once.png")).convert("RGB"),
                    "C": Image.open(F("09_cata_sara.png")).convert("RGB")})
     titulo = ov.tarjeta_titulo("Capítulo 2")
-    fin = ov.pantalla_final(["¿Quién tiene", "pruebas de tu ropa?"],
-                            proximo="Cap. 3 · domingo 6 de diciembre · 20:00",
-                            ganadora="Ganadora caso N°1: @______")
+    fin = ov.pantalla_final(["¿Con qué amiga", "has compartido ropa?"],
+                            proximo="Cap. 3 · domingo 6 de diciembre · 20:00")
     sub = {}
 
     def subt(txt):

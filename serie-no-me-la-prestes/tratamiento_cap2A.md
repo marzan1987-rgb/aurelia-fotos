@@ -40,7 +40,7 @@ Una investigadora con humor arma su caso sobre un panel de corcho. Las fotos de 
 | 8 | 17,4–20,0 | **CORTE POR COINCIDENCIA:** la polaroid C congelada se aleja y ahora está **en tu mano**. Primer plano tuyo con luz de lámpara: sorpresa que se vuelve sonrisa *(nueva N2, animada)*. | "¿Saben qué? Esto es buena noticia." | La música vuelve en tono mayor y cálido. |
 | 9 | 20,0–24,6 | **PLANO MEDIO:** el alivio, en el mismo set, con las manos juntas, un suspiro y una sonrisa *(nueva N3, animada)*. | "Si ya tiene la suya… al fin me va a devolver la mía." | La música sube. |
 | 10 | 24,6–26,2 | **REMATE:** en el panel aparece un post-it nuevo, "DEVOLUCIÓN: ✓ pronto ♥". Cae lentamente al suelo *(se arma aquí, sin créditos)*. | — | Un sonido de papel y una nota musical que queda colgando. Ironía dramática: el público sabe que no va a volver. |
-| 11 | 26,2–31,0 | **Hilo rojo → PANTALLA FINAL:** "¿Quién tiene pruebas de tu ropa?" · Gift Card de $15.000 · "Ganadora caso N°1: @___" · "Cap. 3 · domingo 6". | Opcional: "¿Quién tiene pruebas de tu ropa? Etiquétala y participa." | Cierre musical. |
+| 11 | 26,2–31,0 | **Hilo rojo → PANTALLA FINAL:** "¿Con qué amiga has compartido ropa?" · Gift Card de $15.000 · "Cap. 3 · domingo 6". | Opcional: "¿Con qué amiga has compartido ropa? Etiquétala y participa." | Cierre musical. |
 | 12 | 31,0–32,5 | **GANCHO DESPUÉS DEL CIERRE:** fondo negro, suena una notificación y aparece un mensaje de la Cata: *"oye… ¿me prestas tu short de lentejuelas? 🎉"* | — | Sonido de notificación y corte a negro. Prepara el capítulo 3 (opción 3C, "¿En qué momento?"). |
 
 **Ritmo:** los cortes de las pruebas van al pulso de la música (~105 bpm). El silencio de la prueba C es el único "respiro" y por eso pega.
@@ -84,7 +84,7 @@ Kling 720p, 5 s, a 12,5 créditos cada clip:
    - "Nuevo capítulo", con el enlace al reel.
    - Una encuesta: "¿Le devolverá la Colomba?" con las opciones "Sí, ahora sí" y "Ni soñando".
    - "Prueba C", con la Blusa Sara y el sticker de producto.
-4. **Comentario fijado** con las bases del sorteo y el anuncio de la ganadora del caso N°1.
+4. **Comentario fijado** con las bases del concurso.
 
 ## 8. Costo total estimado
 | Concepto | Créditos |
@@ -98,8 +98,28 @@ Kling 720p, 5 s, a 12,5 créditos cada clip:
 ## 9. Plan para publicar hoy (viernes 4, 20:00)
 - Con tu OK: animación de los 5 clips y la voz (~30 min de generación).
 - Armado final con voz, música y efectos (~1 h) → revisión → se publica a las 20:00.
-- La ganadora del caso N°1 tiene que estar sorteada antes del armado, para ponerla en la pantalla final.
 
 ## 10. Antes de publicar, revisar
 - **Stock:** el Conjunto Matilde tenía 2 unidades. Revisar también la Blusa Sara, porque es la prenda que la historia "vende".
-- **Ganadora del caso N°1:** confirmar su usuario para ponerlo en la pantalla final.
+
+## 11. Concurso del capítulo 2
+**Mecánica:** etiquetar en los comentarios a la amiga con la que has compartido ropa en tu vida.
+**Premio:** una Gift Card de $15.000. **Cierre:** domingo 6 de diciembre a las 18:00. La ganadora se anuncia en el capítulo 3.
+Este capítulo **no anuncia** a la ganadora del capítulo 1.
+
+### Texto de la publicación
+> Capítulo 2: Las pruebas 🔍
+> Cuatro días sin mi blusa Colomba… y la Cata apareció con una blusa nueva. ¿Será que ahora sí me la devuelve? 🙏
+>
+> 🎁 CONCURSO: etiqueta a la amiga con la que has compartido ropa en tu vida y participa por una Gift Card Aurelia de $15.000.
+>
+> Bases:
+> 1. Sigue a @aureliatienda.
+> 2. Etiqueta en los comentarios a tu amiga de clóset compartido (puedes participar las veces que quieras, con una amiga distinta en cada comentario).
+> 3. Cierra el domingo 6 de diciembre a las 18:00. La ganadora se anuncia en el capítulo 3.
+>
+> 👚 En este capítulo: Blusa Colomba, Blusa Sara y Conjunto Matilde.
+> #NoMeLaPrestes #AureliaTienda #AmigoSecreto
+
+### Comentario fijado
+> 📌 Bases del concurso: sigue a @aureliatienda y etiqueta a la amiga con la que has compartido ropa. Una amiga distinta por comentario = una participación más. Cierre: domingo 6 de diciembre a las 18:00. Premio: Gift Card Aurelia de $15.000. Sorteo al azar entre todos los comentarios válidos.

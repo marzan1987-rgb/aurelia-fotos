@@ -16,7 +16,7 @@
 | Mar 1 dic | Cap. 1 "La desaparición" | Blusa Colomba | Gift Card $15.000 |
 | Mié 2 dic | Lanzamiento de la Gift Card física 3D | Gift Card | Ninguno |
 | Jue 3 dic | Live 1 "Abrimos el clóset" | Mercadería nueva | Ninguno |
-| **Vie 4 dic, 20:00** | **Cap. 2 "Las pruebas"** (se anuncia la ganadora del caso N°1) | Colomba, Sara y Matilde | Gift Card $15.000 (cierra dom 6, 18:00) |
+| **Vie 4 dic, 20:00** | **Cap. 2 "Las pruebas"** | Colomba, Sara y Matilde | Concurso "Etiqueta a la amiga con la que has compartido ropa": Gift Card $15.000 (cierra dom 6, 18:00) |
 | Sáb 5 dic | Historias: encuesta "¿Le devolverá la Colomba?" y la prueba C con el sticker de la Blusa Sara | Blusa Sara | Recordatorio |
 | **Dom 6 dic, 20:00** | **Cap. 3** | Short Andrea y Colomba | Gift Card $15.000 (cierra lun 7, 18:00) |
 | **Lun 7 dic, 20:00** | **Cap. 4 "Feliz Navidad, dijeron"** (víspera de feriado: la gente está en casa y con tiempo) | Vestido Leonor y Colomba | Gift Card $15.000 (cierra mié 9, 18:00) |
