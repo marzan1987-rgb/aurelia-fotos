@@ -307,6 +307,12 @@ def construir(modo, tmp):
         (20.3, 21.8, ["Si ya tiene la suya…"]),
         (21.9, 24.4, ["…al fin me va a", "devolver la mía."]),
     ]
+    # los tiempos reales salen de la mezcla de voz (mezcla_cap2.py escribe cap2_tiempos.json)
+    ruta_t = os.path.join(AQUI, "cap2_tiempos.json")
+    if os.path.exists(ruta_t):
+        import json
+        reales = json.load(open(ruta_t))["frases"]
+        subtitulos = [(t0, t1, txt) for (t0, t1), (_, _, txt) in zip(reales, subtitulos)]
     CONGELA = 14.8
     VEL_C = 0.62  # la prueba C va más lenta: se congela de frente, mostrando la blusa
     N2_FOTO = (205, 773, 422, 1027)  # foto de la polaroid en la mano (coords 1080x1920)

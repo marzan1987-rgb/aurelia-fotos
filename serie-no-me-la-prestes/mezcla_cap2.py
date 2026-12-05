@@ -22,21 +22,28 @@ VIDEO = os.path.join(AQUI, "armado", "cap2_video.mp4")
 DUR = 33.1
 
 # ----------------------------------------------------------------- CONFIGURACIÓN
-CONFIG = {"voz": "B", "musica": "1", "cierre": "1"}
+CONFIG = {"voz": "R20", "musica": "1", "cierre": "1"}
 
 # Frases de cada toma: (desde, hasta) dentro del archivo de voz, en segundos.
 TOMAS = {
+    # toma rápida (speech_rate +20): la principal
+    "R20": [(0.47, 1.45), (1.61, 2.97), (3.16, 5.20), (5.47, 7.26), (7.47, 8.13),
+            (8.77, 10.02), (10.17, 11.63), (11.77, 13.42), (13.60, 14.51), (14.67, 16.13)],
     "B": [(0.25, 1.50), (1.90, 3.62), (4.45, 7.12), (7.72, 10.26), (11.15, 12.42),
           (14.60, 17.24), (17.90, 19.64), (20.30, 22.60), (23.25, 24.30), (24.85, 26.25)],
     "A": [(2.00, 2.95), (3.26, 4.78), (4.97, 7.06), (7.39, 9.22), (9.84, 10.64),
           (11.09, 12.90), (12.90, 14.53), (14.86, 16.92), (17.45, 18.52), (19.93, 21.58)],
 }
-# Dónde entra cada frase en el video (segundos). Mismo orden que TOMAS.
+# Dónde entra cada frase: un número = segundo fijo (el corte de imagen); "+x" = x segundos
+# después de que termina la frase anterior. Cada frase debe terminar antes de su LIMITE.
 #  1 Ya van cuatro días · 2 Así que empecé... · 3 Prueba A... · 4 Prueba B... · 5 Y prueba C...
 #  6 Esa no es mi Colomba. Es nueva. · 7 La compró con su tarjeta de regalo.
 #  8 ¿Saben qué? Esto es buena noticia. · 9 Si ya tiene la suya... · 10 ...al fin me va a devolver la mía.
-ENTRADAS = [0.30, 2.70, 6.62, 9.15, 11.75, 13.10, 15.70, 18.00, 20.30, 21.90]
-CIERRE = (0.30, 5.20, 26.80)  # "¿Con qué amiga has compartido ropa? Etiquétala..." (desde, hasta, entra)
+ENTRADAS = [0.30, 2.70, 6.70, 9.15, 11.75, 13.00, "+0.25", 18.00, 20.20, "+0.30"]
+LIMITES = [2.60, 4.30, 8.95, 11.55, 12.95, 15.60, 17.35, 20.00, 22.00, 24.50]
+# "¿Con qué amiga has compartido ropa? Etiquétala y participa por una blusa Aurelia."
+CIERRES = {"lento": ("voz_cierre.mp3", 0.30, 5.20), "rapido": ("voz_cierre_rapido.mp3", 0.20, 4.52)}
+CIERRE_ENTRA = 26.80
 
 # Música: (desde, hasta, entra, volumen). Se corta en seco en la prueba C y vuelve con la reacción.
 MUSICA = [(0.0, 9.95, 1.80, 0.30), (24.0, 39.5, 17.95, 0.30)]
@@ -68,12 +75,21 @@ def mezclar(cfg):
             f"adelay={int(t * 1000)}|{int(t * 1000)},volume={vol}[{etiqueta}]")
 
     v = entrada(os.path.join(A, f"voz_{cfg['voz']}.mp3"))
-    for k, ((a, b), t) in enumerate(zip(TOMAS[cfg["voz"]], ENTRADAS)):
+    frases, fin_ant = [], 0.0
+    for k, ((a, b), e) in enumerate(zip(TOMAS[cfg["voz"]], ENTRADAS)):
+        t = fin_ant + float(e[1:]) if isinstance(e, str) else e
+        fin_ant = t + (b - a)
+        if fin_ant > LIMITES[k] + 0.05:
+            print(f"  aviso: la frase {k + 1} termina en {fin_ant:.2f}s, después de su corte ({LIMITES[k]}s)")
+        frases.append((round(t, 2), round(fin_ant + 0.15, 2)))
         pista(v, a, b, t, VOL_VOZ, f"v{k}")
         voces.append(f"[v{k}]")
+    import json
+    json.dump({"voz": cfg["voz"], "frases": frases}, open(os.path.join(AQUI, "cap2_tiempos.json"), "w"), indent=1)
     if cfg["cierre"] == "1":
-        c = entrada(os.path.join(A, "voz_cierre.mp3"))
-        pista(c, CIERRE[0], CIERRE[1], CIERRE[2], VOL_VOZ, "vc")
+        archivo, a, b = CIERRES["rapido" if cfg["voz"].startswith("R") else "lento"]
+        c = entrada(os.path.join(A, archivo))
+        pista(c, a, b, CIERRE_ENTRA, VOL_VOZ, "vc")
         voces.append("[vc]")
     m = entrada(os.path.join(A, f"musica_{cfg['musica']}.mp3"))
     mus = []
