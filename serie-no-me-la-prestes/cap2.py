@@ -280,7 +280,7 @@ def construir(modo, tmp):
                    "B": Image.open(F("08_cata_once.png")).convert("RGB"),
                    "C": Image.open(F("09_cata_sara.png")).convert("RGB")})
     titulo = ov.tarjeta_titulo("Capítulo 2")
-    fin = ov.pantalla_final(["¿Con qué amiga", "has compartido ropa?"],
+    fin = ov.pantalla_final(["¿Con qué amiga", "has compartido ropa?"], premio="Blusa Aurelia",
                             proximo="Cap. 3 · domingo 6 de diciembre · 20:00")
     sub = {}
 
