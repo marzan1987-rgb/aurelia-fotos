@@ -1,6 +1,6 @@
 # Capítulo 2 · "Las pruebas" · Tratamiento de dirección
 
-**Publicación:** sábado 5 de diciembre, 20:00 · Reel 9:16 · 30 s aprox.
+**Publicación:** viernes 4 de diciembre, 20:00 · Reel 9:16 · 30 s aprox.
 **Prendas:** Blusa Colomba (la Cata), Blusa Sara (la Cata) y Conjunto Matilde (tú).
 
 ---
@@ -30,7 +30,7 @@ Una investigadora con humor arma su caso sobre un panel de corcho. Las fotos de 
 
 | # | Tiempo | Toma | Voz en off | Pantalla y sonido |
 |---|---|---|---|---|
-| 1 | 0,0–1,8 | **INSERTO MACRO** *(nueva N1, animada)*: una mano clava una chinche en una polaroid y el hilo coral queda tenso. No se ve la cara. | "Ya van seis días." | Texto "CASO N°1 · DÍA 6", escrito como a máquina. Click de la chinche y un golpe grave. |
+| 1 | 0,0–1,8 | **INSERTO MACRO** *(nueva N1, animada)*: una mano clava una chinche en una polaroid y el hilo coral queda tenso. No se ve la cara. | "Ya van cuatro días." | Texto "CASO N°1 · DÍA 4", escrito como a máquina. Click de la chinche y un golpe grave. |
 | 2 | 1,8–4,3 | **PLANO MEDIO**, tú frente al panel con los brazos cruzados *(foto B, animada)*. La cámara se acerca lento y tú inclinas la cabeza con media sonrisa. | "Así que empecé a juntar pruebas." | Entra la música de detective (contrabajo con pizzicato). |
 | 3 | 4,3–5,6 | **Transición con el hilo rojo** hacia la tarjeta "No me la prestes · Capítulo 2". | — | Un silbido de aire y la vibración del hilo. |
 | 4 | 5,6–6,4 | **ENTRADA:** el panel en primer plano. La cámara se mete en la polaroid A *(se arma aquí, sin créditos)*. | — | Un "whoosh" corto. |
@@ -40,7 +40,7 @@ Una investigadora con humor arma su caso sobre un panel de corcho. Las fotos de 
 | 8 | 17,4–20,0 | **CORTE POR COINCIDENCIA:** la polaroid C congelada se aleja y ahora está **en tu mano**. Primer plano tuyo con luz de lámpara: sorpresa que se vuelve sonrisa *(nueva N2, animada)*. | "¿Saben qué? Esto es buena noticia." | La música vuelve en tono mayor y cálido. |
 | 9 | 20,0–24,6 | **PLANO MEDIO:** el alivio, en el mismo set, con las manos juntas, un suspiro y una sonrisa *(nueva N3, animada)*. | "Si ya tiene la suya… al fin me va a devolver la mía." | La música sube. |
 | 10 | 24,6–26,2 | **REMATE:** en el panel aparece un post-it nuevo, "DEVOLUCIÓN: ✓ pronto ♥". Cae lentamente al suelo *(se arma aquí, sin créditos)*. | — | Un sonido de papel y una nota musical que queda colgando. Ironía dramática: el público sabe que no va a volver. |
-| 11 | 26,2–31,0 | **Hilo rojo → PANTALLA FINAL:** "¿Quién tiene pruebas de tu ropa?" · Gift Card de $15.000 · "Ganadora caso N°1: @___" · "Cap. 3 · lunes 7". | Opcional: "¿Quién tiene pruebas de tu ropa? Etiquétala y participa." | Cierre musical. |
+| 11 | 26,2–31,0 | **Hilo rojo → PANTALLA FINAL:** "¿Quién tiene pruebas de tu ropa?" · Gift Card de $15.000 · "Ganadora caso N°1: @___" · "Cap. 3 · domingo 6". | Opcional: "¿Quién tiene pruebas de tu ropa? Etiquétala y participa." | Cierre musical. |
 | 12 | 31,0–32,5 | **GANCHO DESPUÉS DEL CIERRE:** fondo negro, suena una notificación y aparece un mensaje de la Cata: *"oye… ¿me prestas tu short de lentejuelas? 🎉"* | — | Sonido de notificación y corte a negro. Prepara el capítulo 3 (opción 3C, "¿En qué momento?"). |
 
 **Ritmo:** los cortes de las pruebas van al pulso de la música (~105 bpm). El silencio de la prueba C es el único "respiro" y por eso pega.
@@ -95,7 +95,7 @@ Kling 720p, 5 s, a 12,5 créditos cada clip:
 | Música y efectos | Por cotizar |
 | **Total** | **~57–73**, de unos 2.603 disponibles (menos del 3 %) |
 
-## 9. Plan para publicar hoy (sábado 5, 20:00)
+## 9. Plan para publicar hoy (viernes 4, 20:00)
 - Con tu OK: animación de los 5 clips y la voz (~30 min de generación).
 - Armado final con voz, música y efectos (~1 h) → revisión → se publica a las 20:00.
 - La ganadora del caso N°1 tiene que estar sorteada antes del armado, para ponerla en la pantalla final.

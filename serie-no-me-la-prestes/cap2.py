@@ -177,7 +177,7 @@ class Panel:
         for c in centros.values():
             d.ellipse([c[0] - 16 * E, c[1] - 16 * E, c[0] + 16 * E, c[1] + 16 * E], fill=(200, 30, 50))
             d.ellipse([c[0] - 7 * E, c[1] - 9 * E, c[0], c[1] - 2 * E], fill=(255, 150, 160))
-        for txt, xy, col, rot in ((["DÍA 6", "¿Y la", "Colomba?"], (720, 120), (255, 236, 140), 6),
+        for txt, xy, col, rot in ((["DÍA 4", "¿Y la", "Colomba?"], (720, 120), (255, 236, 140), 6),
                                   (["30 NOV", "asado", "de la pega"], (80, 1660), (255, 190, 200), -5),
                                   (["¿Gift", "Card?"], (760, 1500), (190, 230, 210), 4)):
             n = post_it(txt, 300 * E // 2 + 60, col).rotate(rot, expand=True, resample=Image.BICUBIC)
@@ -281,7 +281,7 @@ def construir(modo, tmp):
                    "C": Image.open(F("09_cata_sara.png")).convert("RGB")})
     titulo = ov.tarjeta_titulo("Capítulo 2")
     fin = ov.pantalla_final(["¿Quién tiene", "pruebas de tu ropa?"],
-                            proximo="Cap. 3 · lunes 7 de diciembre · 20:00",
+                            proximo="Cap. 3 · domingo 6 de diciembre · 20:00",
                             ganadora="Ganadora caso N°1: @______")
     sub = {}
 
@@ -291,13 +291,13 @@ def construir(modo, tmp):
             sub[k] = ov.bloque(txt, H * Y_SUB, tam=46)
         return sub[k]
 
-    caso = ov.titulo(["caso n°1 · día 6"], H * 0.17, tam=50)
+    caso = ov.titulo(["caso n°1 · día 4"], H * 0.17, tam=50)
     producto = ov.bloque(["Blusa Sara · aureliatienda.cl"], H * 0.17, tam=40, caja=CORAL)
     timbres = {k: timbre(f"PRUEBA {k}") for k in "ABC"}
     noti = notificacion()
 
     subtitulos = [
-        (0.3, 2.5, ["Ya van seis días."]),
+        (0.3, 2.5, ["Ya van cuatro días."]),
         (2.7, 4.3, ["Así que empecé", "a juntar pruebas."]),
         (6.7, 9.0, ["Prueba A: se la puso", "para ir a la pega."]),
         (9.15, 11.6, ["Prueba B:", "en la once de la tía."]),
