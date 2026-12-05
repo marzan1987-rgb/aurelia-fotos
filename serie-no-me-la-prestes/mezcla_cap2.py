@@ -46,7 +46,7 @@ CIERRES = {"lento": ("voz_cierre.mp3", 0.30, 5.20), "rapido": ("voz_cierre_rapid
 CIERRE_ENTRA = 26.80
 
 # Música: (desde, hasta, entra, volumen). Se corta en seco en la prueba C y vuelve con la reacción.
-MUSICA = [(0.0, 9.95, 1.80, 0.30), (24.0, 39.5, 17.95, 0.30)]
+MUSICA = [(0.0, 9.95, 1.80, 0.36), (24.0, 39.5, 17.95, 0.36)]
 
 # Efectos: (archivo, entra, volumen)
 EFECTOS = [
@@ -110,13 +110,21 @@ def mezclar(cfg):
     filtros.append(f"{''.join(voces)}amix=inputs={len(voces)}:normalize=0,asplit=2[voz][llave]")
     filtros.append(f"{''.join(mus)}amix=inputs={len(mus)}:normalize=0[mus]")
     # la música baja sola cuando habla la voz (ducking)
-    filtros.append("[mus][llave]sidechaincompress=threshold=0.03:ratio=8:attack=15:release=350[musd]")
+    filtros.append("[mus][llave]sidechaincompress=threshold=0.02:ratio=10:attack=10:release=400[musd]")
     filtros.append(f"[voz][musd]{''.join(resto)}amix=inputs={2 + len(resto)}:normalize=0,"
-                   f"atrim=0:{DUR},alimiter=limit=0.95,loudnorm=I=-14:TP=-1.5:LRA=11[aout]")
+                   f"atrim=0:{DUR}[aout]")
     os.makedirs(os.path.join(AQUI, "armado"), exist_ok=True)
+    # 1) mezcla cruda; 2) ganancia FIJA hasta -14 LUFS (respeta la diferencia voz/música)
+    crudo = os.path.join(A, "_mezcla_cruda.wav")
+    subprocess.run(["ffmpeg", "-y", "-loglevel", "error", *entradas, "-filter_complex", ";".join(filtros),
+                    "-map", "[aout]", "-ar", "44100", crudo], check=True)
+    r = subprocess.run(["ffmpeg", "-i", crudo, "-af", "ebur128", "-f", "null", "-"],
+                       capture_output=True, text=True).stderr
+    integ = float([ln for ln in r.splitlines() if ln.strip().startswith("I:")][-1].split()[1])
+    ganancia = -14.0 - integ
     final = os.path.join(AQUI, "armado", f"capitulo2_final_voz{cfg['voz']}_mus{cfg['musica']}.mp4")
-    subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", VIDEO, *entradas, "-filter_complex",
-                    ";".join(filtros), "-map", "0:v", "-map", "[aout]", "-c:v", "copy", "-c:a", "aac",
+    subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", VIDEO, "-i", crudo, "-map", "0:v", "-map", "1:a",
+                    "-af", f"volume={ganancia:.2f}dB,alimiter=limit=0.89", "-c:v", "copy", "-c:a", "aac",
                     "-b:a", "192k", "-ar", "44100", "-t", str(DUR), final], check=True)
     return final
 
