@@ -17,18 +17,16 @@
 | Mié 2 dic | Lanzamiento de la Gift Card física 3D | Gift Card | Ninguno |
 | Jue 3 dic | Live 1 "Abrimos el clóset" | Mercadería nueva | Ninguno |
 | **Vie 4 dic, 20:00** | **Cap. 2 "Las pruebas"** | Colomba, Sara y Matilde | Concurso "Etiqueta a la amiga con la que has compartido ropa": una blusa Aurelia (cierra dom 6, 18:00) |
-| Sáb 5 dic | Historias: encuesta "¿Le devolverá la Colomba?" y la prueba C con el sticker de la Blusa Sara | Blusa Sara | Recordatorio |
-| **Dom 6 dic, 20:00** | **Cap. 3** | Short Andrea y Colomba | Gift Card $15.000 (cierra lun 7, 18:00) |
-| **Lun 7 dic, 20:00** | **Cap. 4 "Feliz Navidad, dijeron"** (víspera de feriado: la gente está en casa y con tiempo) | Vestido Leonor y Colomba | Gift Card $15.000 (cierra mié 9, 18:00) |
-| **Mar 8 dic (feriado)** | **Sin capítulo.** Carrusel "Looks de Año Nuevo" con el Short Andrea e historias de recordatorio del sorteo | Short Andrea | Recordatorio |
-| Mié 9 dic, 10:00 | Correo 3: amigo secreto con la Gift Card | Gift Card | Ninguno |
-| **Mié 9 dic, 20:00** | **Cap. 5 "La cartera es sagrada"** y Live 2 a las 20:30 | Cartera Victoria, por encargo | Gift Card $15.000 (cierra jue 10, 18:00) |
-| **Jue 10 dic, 20:00** | **Cap. 6 "La solución" (final)** | Gift Card | 2 Gift Cards de $30.000 |
-| Sáb 12 dic, 23:59 | Cierre del concurso final (2 días y medio, con fin de semana incluido) | Ninguna | Ninguno |
-| Dom 13 dic, 20:00 | Live 3: sorteo en vivo | Ninguna | Ninguno |
-| Mié 23 dic | Escena post-créditos | Short Andrea | Ninguno |
+| Mar 8 dic (feriado) | Carrusel "Looks de Año Nuevo" (Short Andrea) y producción del cap. 3 | Short Andrea | — |
+| Mié 9 dic, 10:00 | Correo 3: amigo secreto con la Gift Card | Gift Card | — |
+| **Mié 9 dic, 20:00** | **Cap. 3 "¿En qué momento?"** | Short Andrea, Colomba y Blusa Pili | Producto (cierra jue 10, 18:00) |
+| **Jue 10 dic, 20:00** | **Cap. 4 "Feliz Navidad, dijeron"** | Vestido Leonor y Colomba | Producto (cierra vie 11, 18:00) |
+| **Vie 11 dic, 20:00** | **Cap. 5 "La cartera es sagrada"** y Live 2 | Cartera Victoria, por encargo | Producto (cierra sáb 12, 11:00) |
+| **Sáb 12 dic, 12:00** | **Cap. 6 "La solución" (final)** | Gift Card | 2 Gift Cards de $30.000 (cierra dom 13, 23:59) |
+| Lun 14 dic, 20:00 | Live 3: sorteo en vivo | — | — |
+| Mié 23 dic | Escena post-créditos | Short Andrea | — |
 
-**Reglas del calendario (actualizado el 4 de diciembre):**
+**Reglas del calendario (actualizado el 8 de diciembre; guiones en `guiones_cap3-6_final.md`):**
 - **La serie termina el jueves 10 y el sorteo final es el domingo 13**, así quedan días para que las clientas compren su Gift Card y para que las ganadoras alcancen a usar la suya antes de los amigos secretos (cierre ~15 de diciembre).
 - Los capítulos se publican a las **20:00**, el horario de más uso en la tarde.
 - **El feriado del martes 8 queda sin capítulo.** El lunes 7 en la noche es víspera de feriado y suele tener buen alcance; por eso el sorteo del cap. 4 dura un poco más. El feriado se usa para contenido liviano de venta (looks de Año Nuevo).
