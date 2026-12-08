@@ -23,6 +23,8 @@ from cap2 import (CORAL, MORADO, H, W, FPS, Fija, Panel, calido, con_alfa, corti
 
 ov = c2.ov
 FOTOS = os.environ.get("CAP3_FOTOS", os.path.join(AQUI, "fotos_cap3"))
+NUEVAS = os.environ.get("CAP3_NUEVAS", os.path.join(AQUI, "fotos_cap3_nuevas"))
+SIN_ETIQUETAS = True  # las fotos ya son las reales
 AUDIO = os.path.join(AQUI, "audio_cap2")
 Y_SUB = c2.Y_SUB
 
@@ -111,7 +113,7 @@ def panel_recuento(panel, notas, t):
     """El panel con los post-its del recuento que se clavan uno a uno."""
     E = Panel.E
     img = panel.ventana(100 * E, 380 * E, 100 * E + W * E * 0.8, 380 * E + H * E * 0.8).convert("RGBA")
-    pos = [(330, 820, -5, (255, 236, 140)), (330, 1230, 4, (255, 190, 200))]
+    pos = [(90, 640, -5, (255, 236, 140)), (560, 720, 4, (255, 190, 200))]
     d = ImageDraw.Draw(img)
     puestos = []
     for k, (txt, t0) in enumerate(notas):
@@ -137,18 +139,16 @@ def panel_recuento(panel, notas, t):
 
 # ---------- guiones ----------
 def guion(op):
-    s = {k: Fija(F(n), g) for k, n, g in (
-        ("closet", "05_abraza.png", None), ("closet_blur", "05_abraza.png", None),
-        ("sofa", "03_sofa.png", calido), ("alivio", "N3_alivio.png", None), ("alivio2", "02_alivio.png", None),
-        ("terraza", "09_cata_sara.png", None), ("short", "ref_andrea_b.jpg", None),
-        ("sale", "N4_general.png", calido), ("cata_casa", "08_cata_once.png", calido))}
-    blur = s["closet_blur"].im.filter(ImageFilter.GaussianBlur(14))
-    blur = Image.blend(blur, Image.new("RGB", blur.size, (10, 10, 14)), 0.35)
-    s["closet_blur"].im = blur
+    N = lambda n: os.path.join(NUEVAS, n)  # noqa: E731
+    s = {k: Fija(r, g) for k, r, g in (
+        ("colgador", N("01.jpg"), None), ("frente", N("02.jpg"), None), ("lentejuela", N("03.jpg"), None),
+        ("sofa", N("04.jpg"), calido), ("frente_risa", N("05.jpg"), None), ("terraza", N("06.jpg"), None),
+        ("guantes", N("07.jpg"), None), ("sale", N("08.jpg"), calido), ("regadera", N("09.jpg"), calido),
+        ("llaves", N("10.jpg"), None))}
     flash_img = s["sofa"] if op == "A" else s["sale"]
-    panel = Panel({"A": Image.open(F("03_sofa.png" if op == "A" else "N4_general.png")).convert("RGB"),
-                   "B": Image.open(F("08_cata_once.png")).convert("RGB"),
-                   "C": Image.open(F("09_cata_sara.png")).convert("RGB")})
+    panel = Panel({"A": Image.open(N("04.jpg" if op == "A" else "08.jpg")).convert("RGB"),
+                   "B": Image.open(F("09_cata_sara.png")).convert("RGB"),
+                   "C": Image.open(F("08_cata_once.png")).convert("RGB")})
     titulo = ov.tarjeta_titulo("Capítulo 3")
     fin = pantalla_final(["¿Quién te pide ropa", "en el peor momento?"], "Short Lentejuelas Andrea",
                          "Cap. 4 · jueves 10 de diciembre · 20:00", "Ganadora del cap. 2: @por_confirmar")
@@ -209,37 +209,37 @@ def guion(op):
     def toma(t):
         if op == "A":
             if t < 2.6:
-                return kb(s["closet_blur"], 0, 2.6, t, 1.0, 1.1, 0.45, 0.35)
+                return kb(s["colgador"], 0, 2.6, t, 1.0, 1.1, 0.45, 0.4)
             if t < T_TIT:
-                return kb(s["closet"], 2.6, T_TIT, t, 1.0, 1.06, 0.5, 0.35)
+                return kb(s["frente"], 2.6, T_TIT, t, 1.0, 1.06, 0.5, 0.35)
             if t < T_TIT + 0.5:
-                return cortina(s["closet"].cuadro(z=1.06, cx=0.5, cy=0.35), titulo, (t - T_TIT) / 0.5)
+                return cortina(s["frente"].cuadro(z=1.06, cx=0.5, cy=0.35), titulo, (t - T_TIT) / 0.5)
             if t < T_LEN:
                 return titulo
             if t < T_PAN:  # macro de lentejuela (provisoria: el short de referencia)
-                return kb(s["short"], T_LEN, T_PAN, t, 2.4, 2.9, 0.5, 0.55)
+                return kb(s["lentejuela"], T_LEN, T_PAN, t, 1.0, 1.15, 0.5, 0.55)
             if t < T_FB:
                 return panel.entrada("A", (t - T_PAN) / (T_FB - T_PAN))
             if t < T_PRE:
                 return kb(flash_img, T_FB, T_PRE, t, 1.0, 1.08, 0.5, 0.4)
             if t < T_TER:
-                return kb(s["alivio2"], T_PRE, T_TER, t, 1.0, 1.06, 0.5, 0.35)
+                return kb(s["frente_risa"], T_PRE, T_TER, t, 1.0, 1.06, 0.5, 0.35)
         else:
             if t < T_TIT:
-                return cinta(kb(s["closet"], 0, T_TIT, t, 1.0, 1.08, 0.5, 0.4), t)
+                return cinta(kb(s["guantes"], 0, T_TIT, t, 1.0, 1.08, 0.5, 0.4), t)
             if t < T_TIT + 0.5:
-                a = cinta(s["closet"].cuadro(z=1.08, cx=0.5, cy=0.4), T_TIT)
+                a = cinta(s["guantes"].cuadro(z=1.08, cx=0.5, cy=0.4), T_TIT)
                 return cortina(a, titulo, (t - T_TIT) / 0.5)
             if t < T_FB:
                 return titulo
             if t < T_FB2:
                 return kb(s["sale"], T_FB, T_FB2, t, 1.0, 1.08, 0.5, 0.45)
             if t < T_PRE:
-                return kb(s["cata_casa"], T_FB2, T_PRE, t, 1.04, 1.12, 0.6, 0.45)
+                return kb(s["regadera"], T_FB2, T_PRE, t, 1.0, 1.08, 0.5, 0.5)
             if t < T_TER:
-                return kb(s["alivio"], T_PRE, T_TER, t, 1.0, 1.06, 0.5, 0.35)
+                return kb(s["llaves"], T_PRE, T_TER, t, 1.0, 1.06, 0.5, 0.4)
         if t < T_REC:
-            return kb(s["terraza"], T_TER, T_REC, min(t, CONG), 1.0, 1.10, 0.5, 0.42)
+            return kb(s["terraza"], T_TER, T_REC, min(t, CONG), 1.0, 1.10, 0.4, 0.62)
         if t < T_FIN:
             return panel_recuento(panel, notas, t)
         if t < T_FIN + 0.5:
@@ -279,16 +279,17 @@ def guion(op):
                 tb = timbres[k]
                 tb = tb.resize((int(tb.width * esc * 0.8), int(tb.height * esc * 0.8)))
                 tb = con_alfa(tb, min(1, u / 0.06, (t1 - t) / 0.15))
-                img.alpha_composite(tb, ((W - tb.width) // 2, int(H * 0.54) - tb.height // 2))
+                img.alpha_composite(tb, ((W - tb.width) // 2, int(H * (0.30 if k == "D" else 0.45)) - tb.height // 2))
         for tf in flashes:
             if tf <= t < tf + 0.2:
                 img.alpha_composite(Image.new("RGBA", (W, H), (255, 255, 255, int(255 * (1 - (t - tf) / 0.2)))))
         if CONG <= t < T_REC:  # círculo coral sobre el short
             p = suave((t - CONG) / 0.6)
-            ImageDraw.Draw(img).arc([180, 900, 900, 1560], 200, 200 + 380 * p, fill=CORAL + (255,), width=12)
+            ImageDraw.Draw(img).arc([280, 960, 860, 1440], 200, 200 + 380 * p, fill=CORAL + (255,), width=12)
         pon(rotulo, CONG + 0.4, T_REC)
-        for a, b, c in etq:
-            pon(c, a, b, fade=0.05)
+        if not SIN_ETIQUETAS:
+            for a, b, c in etq:
+                pon(c, a, b, fade=0.05)
         return img.convert("RGB")
 
     return DUR, toma, capas, sfx, musica
