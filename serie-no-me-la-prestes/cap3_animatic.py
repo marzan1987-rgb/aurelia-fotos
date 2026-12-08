@@ -27,6 +27,7 @@ NUEVAS = os.environ.get("CAP3_NUEVAS", os.path.join(AQUI, "fotos_cap3_nuevas"))
 SIN_ETIQUETAS = True  # las fotos ya son las reales
 AUDIO = os.path.join(AQUI, "audio_cap2")
 Y_SUB = c2.Y_SUB
+Y_SUB_TERRAZA = 0.81  # en la terraza el subtítulo va bajo el short, para no taparlo
 
 
 def F(n):
@@ -164,7 +165,7 @@ def guion(op):
         subs = [(0.2, 2.5, ["Hoy salgo con mi", "short de lentejuelas…"]), (2.7, 4.3, ["…¿Y mi short?"]),
                 (8.6, 10.6, ["Cata: «¿Me prestas el", "short para Año Nuevo?»"]),
                 (10.7, 12.7, ["Sí, sí, llévatelo…"]), (13.0, 15.3, ["…Ah. En ese momento."]),
-                (16.0, 19.0, ["Y ni siquiera es Año Nuevo."]),
+                (16.0, 19.0, ["Y ni siquiera es Año Nuevo."], Y_SUB_TERRAZA),
                 (19.6, 23.8, ["Recuento: una blusa, un short…", "y contando."])]
         etiquetas = [(0, 2.6, 1, "Clóset abierto: tu mano va al colgador\ndel short y está vacío; se mece. (animada)"),
                      (2.6, 4.4, 2, "Tú frente al clóset, con la Blusa Pili,\nlevantando una ceja, divertida. (animada)"),
@@ -185,7 +186,7 @@ def guion(op):
                 (4.9, 7.9, ["Nueve de la mañana: salgo a trabajar.", "El short, en su lugar."]),
                 (8.2, 11.6, ["Nueve y cinco: llega la Cata", "a «regar las plantas»."]),
                 (12.0, 13.4, ["¿Cómo entró?"]), (13.5, 15.3, ["…Ah. Yo le pasé las llaves."]),
-                (16.0, 19.2, ["Y ni siquiera es Año Nuevo."]),
+                (16.0, 19.2, ["Y ni siquiera es Año Nuevo."], Y_SUB_TERRAZA),
                 (19.7, 24.0, ["Recuento: la blusa, desde el treinta.", "El short, desde hoy."])]
         etiquetas = [(0, T_TIT, 1, "Tu clóset abierto con la cinta coral;\ntú con guantes apuntando al colgador vacío. (animada)"),
                      (T_FB, T_FB2, 3, "Flashback: sales de la casa en la mañana;\nel short colgado en su lugar."),
@@ -200,7 +201,7 @@ def guion(op):
 
     CONG = T_TER + 1.2  # la terraza se congela y aparece el círculo
     etq = [(a, b, etiqueta(n, txt)) for a, b, n, txt in etiquetas]
-    sub_img = [(a, b, ov.bloque(txt, H * Y_SUB, tam=46)) for a, b, txt in subs]
+    sub_img = [(x[0], x[1], ov.bloque(x[2], H * (x[3] if len(x) > 3 else Y_SUB), tam=46)) for x in subs]
 
     def kb(f, t0, t1, t, z0=1.0, z1=1.08, cx=0.5, cy=0.45):
         u = (t - t0) / max(t1 - t0, 0.01)
