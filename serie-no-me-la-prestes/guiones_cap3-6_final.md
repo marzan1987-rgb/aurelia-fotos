@@ -20,12 +20,12 @@
 ---
 
 ## Capítulo 3 · "¿En qué momento?" · miércoles 9, 20:00
-**La idea:** parte justo donde terminó el capítulo 2, con el mensaje de la Cata pidiéndote el short. Tú dices "ni loca"… pero el short ya no está. Haces memoria y descubres que se lo prestaste tú misma, mientras veías una serie sin escuchar.
+**La idea:** se entiende sola, sin depender del final del capítulo 2. Vas a buscar tu short de lentejuelas y el short ya no está. Haces memoria y descubres que se lo prestaste tú misma, mientras veías una serie sin escuchar.
 **Concurso:** *"Etiqueta a la amiga que siempre te pide ropa en el peor momento."*
 
 | # | Toma | Voz en off | Pantalla |
 |---|---|---|---|
-| 1 | **Presente, de noche, en la sala de investigación.** Tu cara iluminada por el celular. Lees el mensaje y levantas una ceja, divertida. | "¿Mi short de lentejuelas? Ni loca." | El mensaje de la Cata del final del cap. 2 |
+| 1 | **Gancho:** abres el clóset y vas directo a un colgador… vacío. Ver la versión 2 en guion_cap3_opciones.md. | "Hoy salgo con mi short de lentejuelas… ¿Y mi short?" | Rótulo "Short Lentejuelas Andrea" |
 | 2 | Cortina de hilo coral → tarjeta "Capítulo 3" | — | — |
 | 3 | **Inserto:** abres el clóset y el colgador del Short Andrea está vacío. En el suelo brilla una lentejuela. | "…¿Y mi short?" | Golpe musical y la música se corta |
 | 4 | **Primer plano:** la lentejuela en tu mano, como evidencia. | — | Timbre "PRUEBA D" |
